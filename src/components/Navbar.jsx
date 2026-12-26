@@ -33,13 +33,19 @@ function Navbar() {
       </div>
 
       <div className="nav-socials">
-        <a href="https://github.com/Manikanta-068"
-          target="_blank" rel="noreferrer">
+        <a
+          href="https://github.com/Manikanta-068"
+          target="_blank"
+          rel="noreferrer"
+        >
           GitHub
         </a>
 
-        <a href="https://linkedin.com/"
-          target="_blank" rel="noreferrer">
+        <a
+          href="https://www.linkedin.com/in/mani-kanta-89b3b236b/"
+          target="_blank"
+          rel="noreferrer"
+        >
           LinkedIn
         </a>
       </div>
